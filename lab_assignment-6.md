@@ -8,6 +8,8 @@
 
 Spatial audio and Head Tracking
 
+The Image view consists of the panorama 360 degree view while the spatial audio consists of the video, and the volume of the audio in the 360 degree video clip can be controlled through phone itself.
+
 Screenshots have been enclosed covering the 360 degree view of a stadium.
 Also, audio will be played according to the screen being visible, for example the sound of the crowd once the user turns towards it to view.
 
