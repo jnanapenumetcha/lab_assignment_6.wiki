@@ -4,7 +4,7 @@
 
 ## **CLASS ID : 70**
 
-** 1)** Developed a Cardboard App: 360 Video Viewer with an additional feature such as
+1) Developed a Cardboard App: 360 Video Viewer with an additional feature such as
 
 Spatial audio and Head Tracking
 
@@ -32,7 +32,7 @@ Also, audio will be played according to the screen being visible, for example th
 ![](https://github.com/jnanapenumetcha/lab_assignment_6/blob/master/Documentation/code.PNG)
 
 
-** 2) **Created an innovative application and deployed it on smart watch emulator.
+ 2) Created an innovative application and deployed it on smart watch emulator.
 
 
 I have deployed the speech to text application on the smart watch, the screenshots of the same have be displayed below.
